@@ -1,4 +1,4 @@
-# pyrefly: ignore [missing-import]
+# pyright: ignore[missing-import]
 from fastapi import APIRouter
 from app.api.v1.endpoints import health
 

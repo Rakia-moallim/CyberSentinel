@@ -1,5 +1,5 @@
 from typing import AsyncGenerator
-# pyrefly: ignore [missing-import]
+# pyright: ignore[missing-import]
 from sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker, create_async_engine
 from app.core.config import settings
 

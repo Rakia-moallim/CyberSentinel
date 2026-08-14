@@ -1,4 +1,4 @@
-# pyrefly: ignore [missing-import]
+# pyright: ignore[missing-import]
 from pydantic import BaseModel, Field
 
 
