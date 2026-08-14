@@ -1,0 +1,19 @@
+{
+  "name": "cybersentinel-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CyberSentinel - Hybrid Threat Detection & Security Monitoring Platform",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev --workspace=apps/web",
+    "build:web": "npm run build --workspace=apps/web",
+    "lint:web": "npm run lint --workspace=apps/web",
+    "typecheck:web": "npm run typecheck --workspace=apps/web"
+  },
+  "devDependencies": {
+    "prettier": "^3.2.5"
+  }
+}
